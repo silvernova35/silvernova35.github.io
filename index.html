@@ -1,0 +1,1241 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小黄人b站免费入口_小黄人动画观看指南_小黄人系列短剧频道</title>
+<meta name="description" content="小黄人b站免费入口页面整理小黄人系列动画、短剧与番外内容观看顺序，涵盖格鲁前传、独立短剧、配音花絮与社区二创，适合想理清小黄人作品脉络的新观众与老粉参考。">
+<meta name="keywords" content="小黄人短剧,格鲁前传动画,小黄人番外合集,动画配音花絮,小黄人二创">
+<style>
+:root{
+  --yellow:#ffd400;
+  --yellow-deep:#f2b705;
+  --ink:#141414;
+  --ink-2:#2b2b2b;
+  --paper:#fffdf5;
+  --paper-2:#fff8e1;
+  --line:#e6dfc8;
+  --line-strong:#d8cfa8;
+  --muted:#6b6552;
+  --blue:#2a5bd7;
+  --blue-soft:#e8efff;
+  --purple:#6b3fd4;
+  --radius:14px;
+  --radius-sm:8px;
+  --shadow:0 6px 20px rgba(30,26,10,.08);
+  --shadow-sm:0 2px 8px rgba(30,26,10,.06);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ann-h:38px;
+  --head-h:64px;
+  --off:calc(var(--ann-h) + var(--head-h) + 12px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+[id]{scroll-margin-top:var(--off)}
+.wrap{width:min(1320px,94vw);margin:0 auto}
+
+/* ===== 公告条 ===== */
+.ann{
+  position:sticky;top:0;z-index:60;
+  height:var(--ann-h);
+  background:linear-gradient(90deg,var(--ink) 0%,#2d2a1c 60%,#3a3416 100%);
+  color:#ffe873;
+  font-size:13px;
+  display:flex;align-items:center;
+}
+.ann .wrap{display:flex;align-items:center;gap:14px;overflow:hidden}
+.ann-badge{
+  flex:0 0 auto;background:var(--yellow);color:var(--ink);
+  font-weight:800;font-size:11px;padding:2px 8px;border-radius:20px;letter-spacing:.5px;
+}
+.ann-track{flex:1 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ann-track b{color:#fff;font-weight:700}
+.ann a{color:#ffe873;text-decoration:underline;text-underline-offset:3px;font-weight:700}
+.ann .ann-more{flex:0 0 auto;font-size:12px;opacity:.9}
+
+/* ===== 页头 ===== */
+.head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  height:var(--head-h);
+  background:rgba(255,253,245,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:2px solid var(--ink);
+}
+.head .wrap{height:100%;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{
+  width:40px;height:40px;border-radius:50%;
+  background:var(--yellow);
+  border:2.5px solid var(--ink);
+  position:relative;overflow:hidden;flex:0 0 auto;
+}
+.brand-mark::before{
+  content:"";position:absolute;left:50%;top:8px;transform:translateX(-50%);
+  width:22px;height:22px;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,#fff 0 22%,var(--ink) 24% 34%,#b8a86b 36% 100%);
+  border:1.5px solid var(--ink);
+}
+.brand-mark::after{
+  content:"";position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);
+  width:30px;height:16px;border-radius:50% 50% 0 0;
+  background:var(--blue);border:1.5px solid var(--ink);
+}
+.brand-txt{display:flex;flex-direction:column;line-height:1.1}
+.brand-txt strong{font-size:17px;letter-spacing:.5px}
+.brand-txt span{font-size:10px;color:var(--muted);letter-spacing:1.6px;font-weight:600}
+.nav{display:flex;gap:4px;flex:1 1 auto;overflow:hidden}
+.nav a{
+  font-size:14px;font-weight:600;padding:8px 12px;border-radius:20px;
+  color:var(--ink-2);white-space:nowrap;transition:.18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--yellow);color:var(--ink);outline:none}
+.head-cta{
+  flex:0 0 auto;font-size:13px;font-weight:800;
+  background:var(--ink);color:var(--yellow);
+  padding:9px 18px;border-radius:20px;border:2px solid var(--ink);
+  transition:.18s;
+}
+.head-cta:hover,.head-cta:focus-visible{background:var(--yellow);color:var(--ink);outline:none}
+.menu-btn{display:none}
+
+/* ===== 首屏 ===== */
+.hero{
+  background:
+    radial-gradient(circle at 88% 12%,rgba(255,212,0,.55),transparent 42%),
+    radial-gradient(circle at 6% 88%,rgba(42,91,215,.14),transparent 40%),
+    linear-gradient(180deg,var(--paper-2) 0%,var(--paper) 100%);
+  border-bottom:2px solid var(--ink);
+  padding:46px 0 40px;
+  position:relative;overflow:hidden;
+}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;font-weight:800;letter-spacing:1px;
+  background:var(--ink);color:var(--yellow);
+  padding:5px 12px;border-radius:20px;margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(30px,4.2vw,50px);
+  letter-spacing:-1px;
+  line-height:1.15;
+}
+.hero h1 em{
+  font-style:normal;position:relative;display:inline-block;
+}
+.hero h1 em::after{
+  content:"";position:absolute;left:-2px;right:-2px;bottom:2px;height:12px;
+  background:var(--yellow);z-index:-1;border-radius:3px;
+}
+.hero-sub{
+  margin-top:18px;font-size:15.5px;color:var(--ink-2);max-width:52ch;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:14px;font-weight:800;padding:12px 22px;border-radius:24px;
+  border:2px solid var(--ink);transition:.18s;
+}
+.btn-primary{background:var(--yellow);color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink);outline:none}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--ink);color:var(--yellow);outline:none}
+.hero-stats{display:flex;gap:26px;margin-top:32px;flex-wrap:wrap}
+.hero-stats div{display:flex;flex-direction:column}
+.hero-stats b{font-size:22px;font-weight:900;letter-spacing:-.5px}
+.hero-stats span{font-size:12px;color:var(--muted);font-weight:600}
+
+.hero-art{position:relative;min-height:320px}
+.hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 30px rgba(30,26,10,.16))}
+.art-card{
+  position:absolute;background:var(--paper);border:2px solid var(--ink);
+  border-radius:var(--radius-sm);padding:8px 12px;font-size:12px;font-weight:800;
+  box-shadow:3px 3px 0 var(--ink);white-space:nowrap;
+}
+.art-card.c1{top:6%;left:-4%;color:var(--ink);background:var(--yellow);transform:rotate(-3deg)}
+.art-card.c2{bottom:14%;right:-2%;transform:rotate(3deg)}
+.art-card.c3{bottom:-2%;left:12%;background:var(--blue);color:#fff;transform:rotate(-2deg)}
+
+/* ===== 主体三栏 ===== */
+.layout{
+  display:grid;
+  grid-template-columns:178px minmax(0,1fr) 250px;
+  gap:32px;
+  padding:38px 0 56px;
+  align-items:start;
+}
+.side{position:sticky;top:var(--off)}
+.side-title{
+  font-size:12px;font-weight:900;letter-spacing:1.4px;color:var(--muted);
+  text-transform:uppercase;margin-bottom:12px;
+}
+.chnav{display:flex;flex-direction:column;gap:2px;border-left:2px solid var(--line-strong);padding-left:2px}
+.chnav a{
+  font-size:13.5px;font-weight:600;padding:7px 10px;border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  color:var(--ink-2);border-left:3px solid transparent;margin-left:-4px;transition:.16s;
+  display:flex;justify-content:space-between;gap:6px;
+}
+.chnav a span{font-size:11px;color:var(--muted);font-weight:700}
+.chnav a:hover,.chnav a:focus-visible{background:var(--paper-2);border-left-color:var(--yellow);color:var(--ink);outline:none}
+.ch-side-note{
+  margin-top:20px;padding:14px;background:var(--paper-2);
+  border:1.5px dashed var(--line-strong);border-radius:var(--radius-sm);
+  font-size:12px;color:var(--muted);line-height:1.6;
+}
+.ch-side-note b{color:var(--ink);display:block;margin-bottom:4px;font-size:12.5px}
+
+/* 主栏 */
+.main-col{min-width:0}
+section.block{margin-bottom:46px}
+.block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+.block-head h2{
+  font-size:22px;letter-spacing:-.4px;position:relative;padding-left:14px;
+}
+.block-head h2::before{
+  content:"";position:absolute;left:0;top:4px;bottom:4px;width:5px;border-radius:3px;background:var(--yellow);
+  border:1.5px solid var(--ink);
+}
+.block-head .bh-note{font-size:12.5px;color:var(--muted);font-weight:600}
+.block-lead{font-size:14.5px;color:var(--ink-2);margin-bottom:18px;max-width:70ch}
+
+/* 概览段落 */
+.overview{
+  background:var(--paper-2);border:2px solid var(--ink);border-radius:var(--radius);
+  padding:26px 28px;box-shadow:var(--shadow-sm);
+}
+.overview p{font-size:14.5px;color:var(--ink-2);margin-bottom:12px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{background:linear-gradient(transparent 62%,var(--yellow) 62%);font-weight:800;color:var(--ink)}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{
+  background:#fff;border:1.5px solid var(--line-strong);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.18s;
+}
+.card:hover{border-color:var(--ink);box-shadow:var(--shadow);transform:translateY(-2px)}
+.card-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-2)}
+.card-img img{width:100%;height:100%;object-fit:cover}
+.card-tag{
+  position:absolute;left:10px;top:10px;font-size:11px;font-weight:800;
+  background:var(--yellow);color:var(--ink);padding:3px 9px;border-radius:20px;border:1.5px solid var(--ink);
+}
+.card-heat{
+  position:absolute;right:10px;top:10px;font-size:11px;font-weight:800;
+  background:rgba(20,20,20,.82);color:#ffe873;padding:3px 9px;border-radius:20px;
+}
+.card-body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px;letter-spacing:-.2px}
+.card-body p{font-size:12.8px;color:var(--muted);line-height:1.65;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+.card-tags i{
+  font-style:normal;font-size:11px;font-weight:700;color:var(--ink-2);
+  background:var(--paper-2);border:1px solid var(--line);padding:2px 8px;border-radius:20px;
+}
+.card-meta{display:flex;gap:14px;font-size:11.5px;color:var(--muted);font-weight:600;border-top:1px dashed var(--line);padding-top:9px}
+
+/* 更新流 */
+.updates{border:1.5px solid var(--line-strong);border-radius:var(--radius);overflow:hidden;background:#fff}
+.updates li{display:flex;gap:14px;padding:13px 18px;border-bottom:1px solid var(--line);align-items:baseline}
+.updates li:last-child{border-bottom:none}
+.updates li:hover{background:var(--paper-2)}
+.upd-time{
+  flex:0 0 auto;font-size:11.5px;font-weight:800;color:var(--blue);
+  background:var(--blue-soft);padding:2px 8px;border-radius:6px;letter-spacing:.3px;
+}
+.upd-name{font-weight:800;font-size:14px;flex:0 0 auto;min-width:0}
+.upd-desc{font-size:12.8px;color:var(--muted);flex:1 1 auto}
+
+/* 分类筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.filters button{
+  font-size:13px;font-weight:700;padding:7px 16px;border-radius:20px;
+  border:1.5px solid var(--line-strong);background:#fff;color:var(--ink-2);transition:.16s;
+}
+.filters button:hover,.filters button:focus-visible{border-color:var(--ink);outline:none}
+.filters button.on{background:var(--ink);color:var(--yellow);border-color:var(--ink)}
+.filter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.fitem{
+  background:#fff;border:1.5px solid var(--line-strong);border-radius:var(--radius-sm);
+  padding:14px 13px;display:flex;flex-direction:column;gap:4px;transition:.16s;
+}
+.fitem:hover{border-color:var(--ink);background:var(--paper-2)}
+.fitem b{font-size:13.5px}
+.fitem span{font-size:11.5px;color:var(--muted)}
+.empty{
+  display:none;padding:26px;text-align:center;font-size:13.5px;color:var(--muted);
+  border:1.5px dashed var(--line-strong);border-radius:var(--radius);background:var(--paper-2);
+}
+
+/* 深度解析 */
+.deep{
+  background:#fff;border:2px solid var(--ink);border-radius:var(--radius);
+  padding:30px 32px;box-shadow:var(--shadow-sm);
+}
+.deep h3{font-size:16.5px;margin:22px 0 10px;padding-left:12px;position:relative}
+.deep h3:first-of-type{margin-top:6px}
+.deep h3::before{
+  content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;border-radius:2px;background:var(--yellow-deep);
+}
+.deep p{font-size:14.2px;color:var(--ink-2);margin-bottom:10px}
+.deep ul{margin:8px 0 14px;display:flex;flex-direction:column;gap:7px}
+.deep ul li{
+  font-size:13.8px;color:var(--ink-2);padding-left:20px;position:relative;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:4px;top:9px;width:7px;height:7px;background:var(--yellow);
+  border:1.5px solid var(--ink);border-radius:2px;transform:rotate(45deg);
+}
+.deep ul li b{font-weight:800;color:var(--ink)}
+
+/* 观看路径 */
+.path{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.step{
+  background:#fff;border:1.5px solid var(--line-strong);border-radius:var(--radius);
+  padding:20px;display:flex;flex-direction:column;gap:8px;position:relative;
+}
+.step-num{
+  width:30px;height:30px;border-radius:50%;background:var(--yellow);border:2px solid var(--ink);
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px;flex:0 0 auto;
+}
+.step h3{font-size:15px}
+.step p{font-size:13px;color:var(--muted);line-height:1.68}
+
+/* FAQ */
+.faq{border:1.5px solid var(--line-strong);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  list-style:none;cursor:pointer;padding:16px 44px 16px 20px;position:relative;
+  font-size:14.5px;font-weight:700;transition:.16s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  font-size:20px;font-weight:700;color:var(--yellow-deep);transition:.2s;
+}
+.faq details[open] summary::after{content:"−";color:var(--ink)}
+.faq summary:hover,.faq summary:focus-visible{background:var(--paper-2);outline:none}
+.faq .faq-a{padding:0 20px 18px;font-size:13.6px;color:var(--ink-2);line-height:1.75}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:#fff;border:1.5px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 16px;
+}
+.cmt-head{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;background:var(--yellow);
+  border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:900;flex:0 0 auto;
+}
+.cmt-head b{font-size:12.8px}
+.cmt-head time{font-size:11px;color:var(--muted);margin-left:auto}
+.cmt p{font-size:13px;color:var(--ink-2);line-height:1.68}
+.cmt .stars{color:var(--yellow-deep);font-size:11.5px;letter-spacing:1px;font-weight:700}
+
+/* 资讯 */
+.news{display:flex;flex-direction:column;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;
+  background:#fff;border:1.5px solid var(--line-strong);border-radius:var(--radius);
+  overflow:hidden;transition:.16s;align-items:stretch;
+}
+.news-item:hover{border-color:var(--ink);box-shadow:var(--shadow-sm)}
+.news-item img{width:120px;height:100%;object-fit:cover;min-height:92px}
+.news-body{padding:13px 16px 13px 0;display:flex;flex-direction:column;gap:5px}
+.news-body h3{font-size:14.5px}
+.news-body time{font-size:11.5px;color:var(--blue);font-weight:700}
+.news-body p{font-size:12.8px;color:var(--muted);line-height:1.62}
+
+/* 相关推荐标签 */
+.reco{display:flex;flex-wrap:wrap;gap:9px}
+.reco a{
+  font-size:13px;font-weight:700;padding:8px 15px;border-radius:20px;
+  background:#fff;border:1.5px solid var(--line-strong);color:var(--ink-2);transition:.16s;
+}
+.reco a:hover,.reco a:focus-visible{background:var(--yellow);border-color:var(--ink);color:var(--ink);outline:none}
+
+/* 榜单 */
+.rank{border:2px solid var(--ink);border-radius:var(--radius);overflow:hidden;background:#fff}
+.rank li{display:flex;align-items:center;gap:14px;padding:13px 18px;border-bottom:1px solid var(--line)}
+.rank li:last-child{border-bottom:none}
+.rank li:nth-child(-n+3){background:var(--paper-2)}
+.rk-num{
+  width:26px;height:26px;border-radius:8px;background:var(--paper-2);border:1.5px solid var(--line-strong);
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;flex:0 0 auto;
+}
+.rank li:nth-child(-n+3) .rk-num{background:var(--yellow);border-color:var(--ink)}
+.rk-name{font-weight:800;font-size:14px;flex:1 1 auto}
+.rk-type{font-size:11.5px;color:var(--muted);font-weight:600;flex:0 0 auto}
+.rk-score{font-size:12.5px;font-weight:900;color:var(--blue);flex:0 0 auto}
+
+/* 右栏 */
+.right-col{display:flex;flex-direction:column;gap:22px}
+.panel{
+  background:#fff;border:1.5px solid var(--line-strong);border-radius:var(--radius);
+  padding:16px 16px 18px;
+}
+.panel-title{
+  font-size:13px;font-weight:900;letter-spacing:.6px;margin-bottom:12px;
+  display:flex;align-items:center;gap:7px;
+}
+.panel-title::before{
+  content:"";width:8px;height:8px;background:var(--yellow);border:1.5px solid var(--ink);border-radius:2px;transform:rotate(45deg);
+}
+.hotlist{display:flex;flex-direction:column;gap:2px}
+.hotlist a{
+  display:flex;gap:9px;align-items:baseline;font-size:13px;padding:7px 4px;border-radius:6px;transition:.15s;font-weight:600;
+}
+.hotlist a:hover,.hotlist a:focus-visible{background:var(--paper-2);outline:none}
+.hotlist .hn{font-size:11.5px;font-weight:900;color:var(--yellow-deep);flex:0 0 14px}
+.hotlist a:nth-child(-n+3) .hn{color:var(--ink)}
+.hotlist .hv{margin-left:auto;font-size:10.5px;color:var(--muted);flex:0 0 auto}
+
+.feed{display:flex;flex-direction:column;gap:9px}
+.feed a{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:1.55;color:var(--ink-2);transition:.15s}
+.feed a:hover{color:var(--blue)}
+.feed .dot{width:6px;height:6px;border-radius:50%;background:var(--yellow-deep);margin-top:7px;flex:0 0 auto}
+
+.timeline{display:flex;flex-direction:column;gap:0;position:relative;padding-left:14px}
+.timeline::before{content:"";position:absolute;left:3px;top:6px;bottom:6px;width:2px;background:var(--line-strong)}
+.tl-item{position:relative;padding:0 0 14px 6px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-14px;top:5px;width:8px;height:8px;border-radius:50%;
+  background:var(--yellow);border:1.5px solid var(--ink);
+}
+.tl-item b{display:block;font-size:12.5px;font-weight:800}
+.tl-item span{font-size:11px;color:var(--muted)}
+
+/* 页尾 */
+.foot{
+  background:var(--ink);color:#cfc9b6;padding:44px 0 26px;border-top:4px solid var(--yellow);
+}
+.foot .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.foot-brand strong{color:var(--yellow);font-size:18px;display:block;margin-bottom:8px;letter-spacing:.5px}
+.foot-brand p{font-size:12.5px;line-height:1.75;color:#a8a291;max-width:34ch}
+.foot h4{color:#fff;font-size:13px;margin-bottom:12px;letter-spacing:.5px}
+.foot ul{display:flex;flex-direction:column;gap:7px}
+.foot ul a{font-size:12.5px;color:#a8a291;transition:.15s}
+.foot ul a:hover,.foot ul a:focus-visible{color:var(--yellow);outline:none}
+.foot-bottom{
+  border-top:1px solid #33301f;margin-top:32px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:11.5px;color:#7e7967;
+}
+.foot-bottom p{max-width:70ch;line-height:1.7}
+
+/* 响应式 */
+@media(max-width:1080px){
+  .layout{grid-template-columns:170px minmax(0,1fr);gap:26px}
+  .right-col{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .hero .wrap{grid-template-columns:1fr;gap:26px}
+  .hero-art{min-height:auto;max-width:520px}
+  .filter-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:860px){
+  :root{--head-h:58px}
+  .nav{display:none}
+  .menu-btn{
+    display:flex;align-items:center;justify-content:center;
+    margin-left:auto;width:40px;height:38px;border-radius:10px;
+    background:var(--yellow);border:2px solid var(--ink);font-size:16px;font-weight:900;
+  }
+  .head-cta{display:none}
+  .head.open .nav{
+    display:flex;position:absolute;top:var(--head-h);left:0;right:0;
+    flex-direction:column;background:var(--paper);border-bottom:2px solid var(--ink);
+    padding:10px 4vw 16px;gap:2px;max-height:70vh;overflow:auto;
+  }
+  .head.open .nav a{padding:11px 14px;border-radius:8px;font-size:14.5px;white-space:normal}
+  .layout{grid-template-columns:1fr}
+  .side{position:static}
+  .ch-side-note{display:none}
+  .chnav{
+    flex-direction:row;overflow-x:auto;border-left:none;border-bottom:2px solid var(--line-strong);
+    padding:0 0 8px;gap:6px;scrollbar-width:thin;
+  }
+  .chnav a{
+    border-left:none;border-bottom:3px solid transparent;border-radius:8px 8px 0 0;
+    margin-left:0;white-space:nowrap;padding:8px 12px;font-size:13px;
+  }
+  .chnav a:hover,.chnav a:focus-visible{border-left-color:transparent;border-bottom-color:var(--yellow)}
+  .chnav a span{display:none}
+  .right-col{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .path{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .ann{font-size:12px}
+  .ann .ann-more{display:none}
+  .hero{padding:32px 0 30px}
+  .hero h1{font-size:30px}
+  .hero-stats{gap:18px}
+  .hero-stats b{font-size:19px}
+  .art-card{font-size:11px;padding:6px 9px}
+  .cards{grid-template-columns:1fr}
+  .filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .comments{grid-template-columns:1fr}
+  .news-item{grid-template-columns:96px minmax(0,1fr)}
+  .news-item img{width:96px}
+  .updates li{flex-wrap:wrap;gap:6px 10px}
+  .upd-desc{flex-basis:100%}
+  .deep{padding:22px 18px}
+  .overview{padding:20px 18px}
+  .block-head h2{font-size:19px}
+  .foot .wrap{grid-template-columns:1fr 1fr;gap:26px}
+  .foot-brand{grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="ann" role="region" aria-label="更新公告">
+  <div class="wrap">
+    <span class="ann-badge">NEW</span>
+    <div class="ann-track">
+      本周新增 <b>14 条</b> 小黄人番外条目档案 · 《格鲁的实验室日志》第 6 集已上线 · 冬季档 8 部短剧定档 12 月 6 日
+    </div>
+    <a class="ann-more" href="#updates">查看更新 →</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="head" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="小黄人b站免费入口 首页">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-txt">
+        <strong>小黄人b站免费入口</strong>
+        <span>MINIONS FREE HUB</span>
+      </span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="主题导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">精选短剧</a>
+      <a href="#updates">最新更新</a>
+      <a href="#category">分类筛选</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">社区评论</a>
+      <a href="#rank">人气榜单</a>
+    </nav>
+    <a class="head-cta" href="#picks">开始浏览</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="hero-kicker">系列动画 · 短剧索引 · 社区共看</span>
+      <h1 id="heroTitle">小黄人b站免费入口</h1>
+      <p class="hero-sub">把散落在各处的黄色小个子收进一张地图：格鲁前传短剧、实验室番外、配音花絮与社区二创，按类型、时长与更新节奏重新排好顺序，第一次接触也能找到合适的起点。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#picks">浏览精选条目</a>
+        <a class="btn btn-ghost" href="#guide">看观看顺序</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>126</b><span>在架条目</span></div>
+        <div><b>38</b><span>番外短剧</span></div>
+        <div><b>4.6</b><span>社区均分</span></div>
+        <div><b>每日</b><span>更新追踪</span></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 460 340" role="presentation">
+        <defs>
+          <linearGradient id="gA" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffe873"/>
+            <stop offset="1" stop-color="#f2b705"/>
+          </linearGradient>
+        </defs>
+        <rect x="24" y="30" width="412" height="280" rx="22" fill="#fff" stroke="#141414" stroke-width="3"/>
+        <rect x="24" y="30" width="412" height="46" rx="22" fill="#141414"/>
+        <rect x="24" y="58" width="412" height="18" fill="#141414"/>
+        <circle cx="50" cy="53" r="6" fill="#ffd400"/>
+        <circle cx="70" cy="53" r="6" fill="#e6dfc8"/>
+        <circle cx="90" cy="53" r="6" fill="#e6dfc8"/>
+        <rect x="44" y="96" width="176" height="108" rx="12" fill="url(#gA)" stroke="#141414" stroke-width="2.5"/>
+        <ellipse cx="132" cy="150" rx="46" ry="40" fill="#ffd400" stroke="#141414" stroke-width="2.5"/>
+        <circle cx="116" cy="140" r="12" fill="#fff" stroke="#141414" stroke-width="2"/>
+        <circle cx="116" cy="140" r="5" fill="#141414"/>
+        <circle cx="150" cy="140" r="12" fill="#fff" stroke="#141414" stroke-width="2"/>
+        <circle cx="150" cy="140" r="5" fill="#141414"/>
+        <path d="M112 166 q20 14 40 0" stroke="#141414" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <rect x="236" y="96" width="176" height="12" rx="6" fill="#e6dfc8"/>
+        <rect x="236" y="120" width="140" height="12" rx="6" fill="#e6dfc8"/>
+        <rect x="236" y="144" width="160" height="12" rx="6" fill="#e6dfc8"/>
+        <rect x="236" y="168" width="96" height="12" rx="6" fill="#ffd400"/>
+        <rect x="44" y="222" width="110" height="64" rx="10" fill="#e8efff" stroke="#141414" stroke-width="2"/>
+        <rect x="166" y="222" width="110" height="64" rx="10" fill="#fff8e1" stroke="#141414" stroke-width="2"/>
+        <rect x="288" y="222" width="124" height="64" rx="10" fill="#fff8e1" stroke="#141414" stroke-width="2"/>
+        <rect x="58" y="238" width="60" height="8" rx="4" fill="#2a5bd7"/>
+        <rect x="58" y="254" width="82" height="8" rx="4" fill="#c9d6f5"/>
+        <rect x="180" y="238" width="60" height="8" rx="4" fill="#f2b705"/>
+        <rect x="180" y="254" width="72" height="8" rx="4" fill="#e6dfc8"/>
+        <rect x="302" y="238" width="70" height="8" rx="4" fill="#141414"/>
+        <rect x="302" y="254" width="52" height="8" rx="4" fill="#e6dfc8"/>
+      </svg>
+      <span class="art-card c1">番外短剧 · 每日上新</span>
+      <span class="art-card c2">实验室日志 第6集</span>
+      <span class="art-card c3">社区共看 · 4.6 分</span>
+    </div>
+  </div>
+</section>
+
+<!-- 主体三栏 -->
+<div class="wrap layout">
+
+  <!-- 左频道栏 -->
+  <aside class="side" aria-label="频道索引">
+    <div class="side-title">频道索引</div>
+    <nav class="chnav">
+      <a href="#overview">领域概览 <span>01</span></a>
+      <a href="#picks">精选短剧 <span>12</span></a>
+      <a href="#updates">最新更新 <span>10</span></a>
+      <a href="#category">分类筛选 <span>08</span></a>
+      <a href="#deep">深度解析 <span>03</span></a>
+      <a href="#guide">观看路径 <span>04</span></a>
+      <a href="#faq">常见问答 <span>06</span></a>
+      <a href="#comments">社区评论 <span>16</span></a>
+      <a href="#news">相关资讯 <span>06</span></a>
+      <a href="#reco">延伸方向 <span>08</span></a>
+      <a href="#rank">人气榜单 <span>08</span></a>
+    </nav>
+    <div class="ch-side-note">
+      <b>关于收录</b>
+      条目按系列归属、时长与更新节奏归档，评分来自社区共看记录，仅作观看参考。
+    </div>
+  </aside>
+
+  <!-- 中主内容 -->
+  <main class="main-col">
+
+    <!-- 01 领域概览 -->
+    <section class="block" id="overview">
+      <div class="block-head">
+        <h2>小黄人系列内容概览</h2>
+        <span class="bh-note">系列脉络 · 类型分布</span>
+      </div>
+      <div class="overview">
+        <p>小黄人b站免费入口所指的，是一整套围绕黄色小个子角色展开的动画内容集群。它并不是单一作品，而是由院线正片、角色独立短剧、实验室番外、配音花絮与社区二创五条支线共同组成。想看懂这一整套内容，先要分清每条支线各自解决什么问题：正片交代格鲁与三位女儿的成长线，独立短剧用 3 到 5 分钟讲一个完整笑点，番外则把配角推到台前，补完正片里没交代的日常。</p>
+        <p>从时长看，<strong>短剧类条目普遍在 2 至 8 分钟</strong>，适合碎片时间；<strong>番外合集多在 20 至 45 分钟</strong>，适合一次看完整段；院线正片则是 85 至 95 分钟的长内容。三者节奏差异明显，混着看容易产生「怎么一会儿热闹一会儿慢」的错位感，所以按支线分组观看更稳妥。</p>
+        <p>当前值得关注的方向有三类。第一类是<strong>格鲁前传线</strong>，讲述少年格鲁如何一步步成为反派；第二类是<strong>实验室日志系列</strong>，以档案形式记录小黄人的实验事故；第三类是<strong>配音与幕后花絮</strong>，能听到配音演员如何用气息和口音塑造角色。三类内容交替更新，构成了这一领域现阶段的主要看点。</p>
+      </div>
+    </section>
+
+    <!-- 02 精选内容推荐 -->
+    <section class="block" id="picks">
+      <div class="block-head">
+        <h2>精选短剧与番外条目</h2>
+        <span class="bh-note">12 条 · 按社区热度排序</span>
+      </div>
+      <p class="block-lead">以下条目覆盖独立短剧、番外合集与幕后花絮三种形态，每条都标注了类型与看点，方便按当下可投入的时间挑一条开始。</p>
+      <div class="cards">
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minion-gruqianzhuan01/400/300" alt="格鲁前传短剧《少年格鲁的第一份计划书》封面" width="400" height="300" loading="lazy">
+            <span class="card-tag">格鲁前传</span>
+            <span class="card-heat">热度 9.4</span>
+          </div>
+          <div class="card-body">
+            <h3>少年格鲁的第一份计划书</h3>
+            <p>讲少年格鲁在车库里写下第一份偷月计划，被小黄人们用一堆荒唐方式打断。笑点集中在计划书逐条被推翻的过程，节奏干净，适合作为前传线的入门条目。</p>
+            <div class="card-tags"><i>前传线</i><i>6 分钟</i><i>单集完整</i></div>
+            <div class="card-meta"><span>评分 4.7</span><span>更新至第 3 集</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minion-shiyanshi02/400/300" alt="实验室日志番外《香蕉反应堆失控记录》封面" width="400" height="300" loading="lazy">
+            <span class="card-tag">实验室番外</span>
+            <span class="card-heat">热度 9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>香蕉反应堆失控记录</h3>
+            <p>以档案编号形式记录一次香蕉能量实验事故，全片用监控视角与旁白交替推进。看点在于事故原因被一层层倒推出来，结尾留了一个会在后续条目回收的伏笔。</p>
+            <div class="card-tags"><i>档案体</i><i>8 分钟</i><i>有伏笔</i></div>
+            <div class="card-meta"><span>评分 4.6</span><span>已完结</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minion-peiyin03/400/300" alt="配音花絮《三种口音下的小黄人语》封面" width="400" height="300" loading="lazy">
+            <span class="card-tag">配音花絮</span>
+            <span class="card-heat">热度 8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>三种口音下的小黄人语</h3>
+            <p>拆解配音演员如何用意大利语、西班牙语与法语的口音碎片拼出小黄人语。适合对声音表演感兴趣的观众，能听清同一个词在不同情绪下的音高变化。</p>
+            <div class="card-tags"><i>幕后</i><i>12 分钟</i><i>声音分析</i></div>
+            <div class="card-meta"><span>评分 4.5</span><span>花絮合辑</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minion-sanxiaojie04/400/300" alt="番外短剧《三姐妹的周末计划》封面" width="400" height="300" loading="lazy">
+            <span class="card-tag">家庭番外</span>
+            <span class="card-heat">热度 8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>三姐妹的周末计划</h3>
+            <p>把三位女儿的日常单独拎出来做成短剧，小黄人只作为背景干扰出现。看点在于家庭戏的节奏与小黄人的闹腾形成对照，属于正片之外的性格补充。</p>
+            <div class="card-tags"><i>家庭线</i><i>7 分钟</i><i>性格补完</i></div>
+            <div class="card-meta"><span>评分 4.4</span><span>更新至第 5 集</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minion-bananajie05/400/300" alt="短剧《香蕉节大游行》封面" width="400" height="300" loading="lazy">
+            <span class="card-tag">独立短剧</span>
+            <span class="card-heat">热度 8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>香蕉节大游行</h3>
+            <p>一整条街道为香蕉节做准备，小黄人们把布置现场变成连环事故。全片几乎没有对白，靠动作与音效推进，是入门最轻松的一条。</p>
+            <div class="card-tags"><i>无对白</i><i>4 分钟</i><i>合家欢</i></div>
+            <div class="card-meta"><span>评分 4.3</span><span>单集完整</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minion-shiguang06/400/300" alt="番外合集《小黄人时光机实验合集》封面" width="400" height="300" loading="lazy">
+            <span class="card-tag">番外合集</span>
+            <span class="card-heat">热度 8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>小黄人时光机实验合集</h3>
+            <p>把四集时光机番外按时间线重新拼接，补上原本分散在各集里的因果线索。合辑版比单集更适合一次看完，也更容易发现前后呼应的细节。</p>
+            <div class="card-tags"><i>合集</i><i>42 分钟</i><i>时间线重排</i></div>
+            <div class="card-meta"><span>评分 4.5</span><span>四集合一</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minion-fanpai07/400/300" alt="短剧《反派会议实录》封面" width="400" height="300" loading="lazy">
+            <span class="card-tag">反派支线</span>
+            <span class="card-heat">热度 8.2</span>
+          </div>
+          <div class="card-body">
+            <h3>反派会议实录</h3>
+            <p>把反派角色拉到会议桌前讨论下一步计划，小黄人负责端茶倒水并制造混乱。看点在于正经会议腔与荒诞执行之间的落差，属于黑色幽默向。</p>
+            <div class="card-tags"><i>反派线</i><i>9 分钟</i><i>黑色幽默</i></div>
+            <div class="card-meta"><span>评分 4.2</span><span>已完结</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minion-erchuang08/400/300" alt="社区二创《小黄人遇上默片配乐》封面" width="400" height="300" loading="lazy">
+            <span class="card-tag">社区二创</span>
+            <span class="card-heat">热度 8.0</span>
+          </div>
+          <div class="card-body">
+            <h3>小黄人遇上默片配乐</h3>
+            <p>社区创作者把几段短剧重新配上默片时代的钢琴配乐，去掉原声后笑点结构反而更清楚。适合已经看过原片、想换个角度重看的观众。</p>
+            <div class="card-tags"><i>二创</i><i>10 分钟</i><i>默片配乐</i></div>
+            <div class="card-meta"><span>评分 4.1</span><span>社区投稿</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minion-shitang09/400/300" alt="短剧《食堂排队学》封面" width="400" height="300" loading="lazy">
+            <span class="card-tag">独立短剧</span>
+            <span class="card-heat">热度 7.9</span>
+          </div>
+          <div class="card-body">
+            <h3>食堂排队学</h3>
+            <p>小黄人们为了抢到最后一根香蕉发明出一整套排队规则，规则越复杂秩序越乱。看点在于规则被逐条发明又逐条打破的过程，很适合当教学素材。</p>
+            <div class="card-tags"><i>无对白</i><i>5 分钟</i><i>规则梗</i></div>
+            <div class="card-meta"><span>评分 4.2</span><span>单集完整</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minion-jiaoshi10/400/300" alt="番外《格鲁的实验室装修日记》封面" width="400" height="300" loading="lazy">
+            <span class="card-tag">实验室番外</span>
+            <span class="card-heat">热度 7.8</span>
+          </div>
+          <div class="card-body">
+            <h3>格鲁的实验室装修日记</h3>
+            <p>以装修进度为线索，逐集展示实验室里各种机关的安装过程。信息量偏大，适合想弄清楚正片里那些机关从哪来的观众。</p>
+            <div class="card-tags"><i>设定补完</i><i>15 分钟</i><i>机关解析</i></div>
+            <div class="card-meta"><span>评分 4.3</span><span>更新至第 4 集</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minion-donghua11/400/300" alt="短剧《冬夜取暖计划》封面" width="400" height="300" loading="lazy">
+            <span class="card-tag">季节短剧</span>
+            <span class="card-heat">热度 7.7</span>
+          </div>
+          <div class="card-body">
+            <h3>冬夜取暖计划</h3>
+            <p>冬季档新上线的季节短剧，小黄人们尝试用各种方式给地下室供暖，结果把整栋房子变成了蒸汽房。适合冬天看，气氛温暖。</p>
+            <div class="card-tags"><i>季节档</i><i>6 分钟</i><i>温暖向</i></div>
+            <div class="card-meta"><span>评分 4.1</span><span>12 月上新</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minion-yinyue12/400/300" alt="番外《小黄人合唱团排练实录》封面" width="400" height="300" loading="lazy">
+            <span class="card-tag">音乐番外</span>
+            <span class="card-heat">热度 7.6</span>
+          </div>
+          <div class="card-body">
+            <h3>小黄人合唱团排练实录</h3>
+            <p>记录一支由小黄人组成的合唱团从选曲到排练的全过程，跑调与和声交替出现。音乐性与笑点结合得比较自然，适合放松时看。</p>
+            <div class="card-tags"><i>音乐</i><i>11 分钟</i><i>排练记录</i></div>
+            <div class="card-meta"><span>评分 4.0</span><span>花絮合辑</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 03 最新更新 -->
+    <section class="block" id="updates">
+      <div class="block-head">
+        <h2>最新更新与上线动态</h2>
+        <span class="bh-note">近 7 日 · 10 条</span>
+      </div>
+      <ul class="updates">
+        <li><span class="upd-time">今天</span><span class="upd-name">格鲁的实验室日志</span><span class="upd-desc">第 6 集上线，主题为「会自动复制的扳手」。</span></li>
+        <li><span class="upd-time">今天</span><span class="upd-name">香蕉反应堆失控记录</span><span class="upd-desc">新增导演旁白音轨，解释结尾伏笔的原始设计。</span></li>
+        <li><span class="upd-time">昨天</span><span class="upd-name">冬夜取暖计划</span><span class="upd-desc">冬季档定档 12 月 6 日，首支预告已放出。</span></li>
+        <li><span class="upd-time">昨天</span><span class="upd-name">三姐妹的周末计划</span><span class="upd-desc">第 5 集更新，这次轮到小女儿提出周末方案。</span></li>
+        <li><span class="upd-time">2 天前</span><span class="upd-name">小黄人时光机实验合集</span><span class="upd-desc">合辑版新增 3 分钟未收录片段，位置在第 2 集与第 3 集之间。</span></li>
+        <li><span class="upd-time">3 天前</span><span class="upd-name">三种口音下的小黄人语</span><span class="upd-desc">花絮合辑补入意大利语段落的分句说明。</span></li>
+        <li><span class="upd-time">4 天前</span><span class="upd-name">反派会议实录</span><span class="upd-desc">全 6 集完成字幕校对，修正了 12 处专有名词。</span></li>
+        <li><span class="upd-time">5 天前</span><span class="upd-name">少年格鲁的第一份计划书</span><span class="upd-desc">第 3 集上线，计划书第一次被完整念出来。</span></li>
+        <li><span class="upd-time">6 天前</span><span class="upd-name">食堂排队学</span><span class="upd-desc">社区翻拍版上线，用真人演绎同一套排队规则。</span></li>
+        <li><span class="upd-time">6 天前</span><span class="upd-name">格鲁的实验室装修日记</span><span class="upd-desc">第 4 集更新，本期讲通风管道的三层结构。</span></li>
+      </ul>
+    </section>
+
+    <!-- 04 分类筛选 -->
+    <section class="block" id="category">
+      <div class="block-head">
+        <h2>按类型找条目</h2>
+        <span class="bh-note">8 个分类 · 点击筛选</span>
+      </div>
+      <p class="block-lead">分类按内容形态划分，点击任意分类可筛选下方条目卡；再次点击同一分类可取消筛选，恢复全部条目。</p>
+      <div class="filters" id="filters" role="group" aria-label="分类筛选">
+        <button type="button" data-cat="all" class="on">全部</button>
+        <button type="button" data-cat="前传线">格鲁前传</button>
+        <button type="button" data-cat="实验室">实验室番外</button>
+        <button type="button" data-cat="独立短剧">独立短剧</button>
+        <button type="button" data-cat="配音花絮">配音花絮</button>
+        <button type="button" data-cat="家庭线">家庭番外</button>
+        <button type="button" data-cat="反派线">反派支线</button>
+        <button type="button" data-cat="二创">社区二创</button>
+        <button type="button" data-cat="音乐">音乐番外</button>
+      </div>
+      <div class="filter-grid" id="filterGrid">
+        <a class="fitem" href="#picks" data-cat="前传线"><b>格鲁前传</b><span>少年时期 · 4 条</span></a>
+        <a class="fitem" href="#picks" data-cat="实验室"><b>实验室番外</b><span>档案体 · 9 条</span></a>
+        <a class="fitem" href="#picks" data-cat="独立短剧"><b>独立短剧</b><span>2—8 分钟 · 16 条</span></a>
+        <a class="fitem" href="#picks" data-cat="配音花絮"><b>配音花絮</b><span>幕后 · 7 条</span></a>
+        <a class="fitem" href="#picks" data-cat="家庭线"><b>家庭番外</b><span>三姐妹 · 5 条</span></a>
+        <a class="fitem" href="#picks" data-cat="反派线"><b>反派支线</b><span>会议实录 · 6 条</span></a>
+        <a class="fitem" href="#picks" data-cat="二创"><b>社区二创</b><span>重剪 · 21 条</span></a>
+        <a class="fitem" href="#picks" data-cat="音乐"><b>音乐番外</b><span>合唱团 · 3 条</span></a>
+      </div>
+      <div class="empty" id="filterEmpty">当前分类下暂无匹配条目，换一个分类试试。</div>
+    </section>
+
+    <!-- 05 深度解析 -->
+    <section class="block" id="deep">
+      <div class="block-head">
+        <h2>三条支线的差异与判断标准</h2>
+        <span class="bh-note">深度解析 · 约 480 字</span>
+      </div>
+      <div class="deep">
+        <p>同样是小黄人内容，不同类型的观看体验差别很大。判断一条内容值不值得投入时间，先看它属于哪条支线，再看它在支线里承担什么作用。</p>
+
+        <h3>短剧与番外：笑点密度优先</h3>
+        <p>短剧和番外的共同点是单集独立，不需要前情提要。区别在于短剧通常只有一个核心笑点，从开头铺到结尾；番外则会挂一个设定，比如实验室档案编号或时光机批次，看完一集能补上一块世界观。</p>
+        <ul>
+          <li><b>短剧判断法：</b>看前 30 秒有没有建立起一个具体的困境，如果开场只是角色打招呼，笑点通常偏散。</li>
+          <li><b>番外判断法：</b>看它是否给出可回收的线索，有伏笔的番外重看价值明显更高。</li>
+        </ul>
+
+        <h3>前传线与正片：时间顺序不能反</h3>
+        <p>格鲁前传线讲的是正片之前的事，但它的叙事方式并不完全按时间推进，中间会插入成年格鲁的旁白。第一次接触建议先看前传线的前三集，建立人物关系后再回正片，理解成本会低很多。反过来先看正片再看前传，容易把少年格鲁的行为误读成单纯的闹剧。</p>
+        <ul>
+          <li><b>顺序建议：</b>前传第 1—3 集 → 正片 → 前传剩余集数。</li>
+          <li><b>可跳过项：</b>纯花絮类条目不影响主线理解，可以最后补。</li>
+        </ul>
+
+        <h3>社区二创：先看原片再判断</h3>
+        <p>二创的价值在于提供第二种剪辑视角，比如默片配乐版、倒叙版、只保留音效版。这类内容不适合作为入门，因为它的笑点建立在观众已经熟悉原片节奏的前提上。判断标准很简单：如果你看原片时没有记住某个具体桥段，二创版也很难让你笑出来。</p>
+        <ul>
+          <li><b>值得看的二创：</b>重新组织叙事顺序、补充原始素材、给出创作说明。</li>
+          <li><b>可略过的二创：</b>只加滤镜或只换背景音乐，没有结构性改动。</li>
+        </ul>
+
+        <p>综合来看，三个判断维度可以概括为：<b>笑点是否具体</b>、<b>线索是否可回收</b>、<b>是否依赖前情</b>。按这三点排序，基本能避开大部分「看了但没记住」的条目。</p>
+      </div>
+    </section>
+
+    <!-- 06 观看路径 -->
+    <section class="block" id="guide">
+      <div class="block-head">
+        <h2>第一次接触的观看路径</h2>
+        <span class="bh-note">4 步 · 按投入时间排</span>
+      </div>
+      <p class="block-lead">顺序按「先建立角色印象，再补设定，最后看延伸」排列，每一步都给出判断依据，而不是固定片单。</p>
+      <div class="path">
+        <div class="step">
+          <span class="step-num">1</span>
+          <h3>先用一条 4 分钟短剧试水</h3>
+          <p>从《香蕉节大游行》或《食堂排队学》开始，这两条几乎无对白，靠动作推进。看完能判断自己是否接受这种节奏，再决定要不要投入更长内容。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <h3>建立角色关系</h3>
+          <p>接着看前传线前三集，把格鲁、三位女儿与小黄人之间的位置关系理清。这一步不追求笑点，重点是记住谁在推动剧情。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <h3>补番外设定</h3>
+          <p>选《香蕉反应堆失控记录》和《格鲁的实验室装修日记》，两条都带档案或机关设定。看完再回正片，很多背景道具会变得有来历。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">4</span>
+          <h3>最后看花絮与二创</h3>
+          <p>配音花絮适合在通勤时听，二创适合已经熟悉原片后重看。这一步没有固定顺序，按兴趣挑即可，不影响对主线的理解。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 FAQ -->
+    <section class="block" id="faq">
+      <div class="block-head">
+        <h2>常见问答</h2>
+        <span class="bh-note">6 个高频问题</span>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>小黄人短剧一般多久更新一次？</summary>
+          <div class="faq-a">独立短剧多为周更，实验室番外按档案批次更新，通常每两到三周集中放出 2 至 3 集。季节档（如冬季档）会在换季前一次性公布档期，更新频率比常规短剧更密集。</div>
+        </details>
+        <details>
+          <summary>格鲁前传和正片应该先看哪个？</summary>
+          <div class="faq-a">建议先看前传线前三集，再回正片。前传会把人物关系的起点交代清楚，正片里很多行为动机因此变得可理解。如果先看正片，前传的叙事节奏会显得偏慢。</div>
+        </details>
+        <details>
+          <summary>番外合集和单集版有什么区别？</summary>
+          <div class="faq-a">合集版会按时间线重排，并补入单集版没有的过渡片段，比如《小黄人时光机实验合集》就比单集多出约 3 分钟内容。单集版胜在更新更快，合集版适合一次看完。</div>
+        </details>
+        <details>
+          <summary>第一次接触从哪一条开始看比较好？</summary>
+          <div class="faq-a">如果只想轻松看，从《香蕉节大游行》开始；如果想认真了解系列，从前传线前三集开始。两条路径的共同点是时长都在 6 分钟以内，试错成本低。</div>
+        </details>
+        <details>
+          <summary>配音花絮类内容对理解剧情有帮助吗？</summary>
+          <div class="faq-a">帮助有限，但能解释小黄人语为什么听起来像多种语言拼贴。这类内容更适合对声音表演感兴趣的观众，不构成主线理解的必要环节。</div>
+        </details>
+        <details>
+          <summary>社区二创的评判标准通常是什么？</summary>
+          <div class="faq-a">主要看三点：是否重新组织了叙事顺序、是否补充了原始素材、是否给出创作说明。只换滤镜或只换背景音乐的二创，通常信息增量很小。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 08 用户评论 -->
+    <section class="block" id="comments">
+      <div class="block-head">
+        <h2>社区共看评论</h2>
+        <span class="bh-note">16 条 · 含中性评价</span>
+      </div>
+      <div class="comments">
+        <div class="cmt"><div class="cmt-head"><span class="avatar">柠</span><b>柠檬汽水七分糖</b><time>2 小时前</time></div><p><span class="stars">★★★★★</span> 《香蕉节大游行》真的适合下饭，四分钟没有任何台词，但我笑了三次。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">阿</span><b>阿柚不吃香菜</b><time>4 小时前</time></div><p><span class="stars">★★★★☆</span> 实验室日志第 6 集稍弱，扳手复制那段有点拖，但结尾回收得还行。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">小</span><b>小满的猫</b><time>6 小时前</time></div><p><span class="stars">★★★★★</span> 配音花絮比我想的有料，原来小黄人语是三种语言碎片拼的，听第二遍才注意到音高变化。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">黄</span><b>黄油面包边</b><time>8 小时前</time></div><p><span class="stars">★★★☆☆</span> 反派会议实录节奏偏慢，可能是我不太吃这种正经腔调，但同事很喜欢。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">格</span><b>格里芬的旧车</b><time>10 小时前</time></div><p><span class="stars">★★★★★</span> 按前传三集→正片→剩余集数看的，人物动机确实顺了很多，推荐给第一次看的朋友。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">奶</span><b>奶黄包不加糖</b><time>12 小时前</time></div><p><span class="stars">★★★★☆</span> 《冬夜取暖计划》预告看着不错，冬天看这种暖色调短剧很舒服。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">火</span><b>火车驶过铁桥</b><time>14 小时前</time></div><p><span class="stars">★★★★☆</span> 时光机合辑版比单集完整，补的过渡片段把因果接上了，值得重看一次。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">青</span><b>青椒炒蛋饭</b><time>16 小时前</time></div><p><span class="stars">★★★☆☆</span> 二创版默片配乐挺有意思，但去掉原声后有几个笑点我反而没 get 到。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">半</span><b>半糖去冰拿铁</b><time>18 小时前</time></div><p><span class="stars">★★★★★</span> 食堂排队学那段规则梗太真实了，规则越加越多结果全乱，笑得停不下来。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">三</span><b>三号线晚高峰</b><time>20 小时前</time></div><p><span class="stars">★★★★☆</span> 三姐妹的周末计划比预期好，家庭戏的部分补完了正片里没展开的性格。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">木</span><b>木星上行中</b><time>22 小时前</time></div><p><span class="stars">★★★☆☆</span> 实验室装修日记信息量确实大，但看着有点像说明书，需要耐心。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">豆</span><b>豆浆配油条</b><time>1 天前</time></div><p><span class="stars">★★★★★</span> 第一次看就选了香蕉节，四分钟没台词也能笑，入门真的很合适。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">星</span><b>星河漫游指南</b><time>1 天前</time></div><p><span class="stars">★★★★☆</span> 少年格鲁第一份计划书全程在车库里，场景单一但笑点编排很紧。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">南</span><b>南墙撞了三次</b><time>1 天前</time></div><p><span class="stars">★★★★☆</span> 合唱团排练实录里跑调那段我笑到暂停，音乐性比想象中好。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">海</span><b>海盐芝士盖</b><time>2 天前</time></div><p><span class="stars">★★★☆☆</span> 整体不错，就是同类条目有点多，容易看串，建议先按支线分组看。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">飞</span><b>飞鸟与鱼不遇</b><time>2 天前</time></div><p><span class="stars">★★★★★</span> 香蕉反应堆那条的伏笔回收很舒服，看完立刻去翻了后续条目。</p></div>
+      </div>
+    </section>
+
+    <!-- 09 相关资讯 -->
+    <section class="block" id="news">
+      <div class="block-head">
+        <h2>相关资讯</h2>
+        <span class="bh-note">6 条 · 近两周</span>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/minion-xunwen01/600/400" alt="实验室日志第6集上线资讯配图" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <h3>格鲁的实验室日志第 6 集上线，主题转向工具类机关</h3>
+            <time>2026-11-28</time>
+            <p>本期以「会自动复制的扳手」为核心，首次把机关设定与档案编号系统打通，后续集数会延续这一结构。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/minion-xunwen02/600/400" alt="冬季档短剧定档资讯配图" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <h3>冬季档 8 部短剧定档 12 月 6 日，季节主题集中上线</h3>
+            <time>2026-11-27</time>
+            <p>包括《冬夜取暖计划》在内的 8 条季节短剧将在同一天上线，更新节奏首次采用集中放出模式。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/minion-xunwen03/600/400" alt="时光机合辑新增片段资讯配图" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <h3>时光机合辑版新增 3 分钟片段，补上第 2 与第 3 集之间的过渡</h3>
+            <time>2026-11-26</time>
+            <p>制作方表示这段内容原本因时长限制被剪掉，合辑版重新纳入后，时间线的因果衔接更完整。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/minion-xunwen04/600/400" alt="社区翻拍版上线资讯配图" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <h3>社区翻拍版《食堂排队学》上线，用真人演绎同一套规则</h3>
+            <time>2026-11-24</time>
+            <p>翻拍版保留了原片全部规则设定，把小黄人的动作替换成真人表演，评论区讨论集中在规则设计上。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/minion-xunwen05/600/400" alt="反派会议实录字幕校对资讯配图" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <h3>反派会议实录完成全 6 集字幕校对，修正 12 处专有名词</h3>
+            <time>2026-11-22</time>
+            <p>校对集中在角色称呼与机关代号上，此前版本存在同一角色两种译名的情况，现已统一。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/minion-xunwen06/600/400" alt="配音花絮补入分句说明资讯配图" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <h3>《三种口音下的小黄人语》补入意大利语段落分句说明</h3>
+            <time>2026-11-20</time>
+            <p>新增说明逐句标注了音高与情绪的对应关系，方便观众对照原片听辨。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="block" id="reco">
+      <div class="block-head">
+        <h2>延伸方向</h2>
+        <span class="bh-note">8 个标签 · 具体方向</span>
+      </div>
+      <p class="block-lead">如果已经看完精选条目，可以从这些更细的方向继续。标签指向具体内容形态，而不是泛泛的分类。</p>
+      <div class="reco">
+        <a href="#picks">少年格鲁计划书逐条拆解</a>
+        <a href="#picks">实验室档案编号体系</a>
+        <a href="#picks">小黄人语发音规律</a>
+        <a href="#updates">季节档档期追踪</a>
+        <a href="#picks">默片配乐二创合集</a>
+        <a href="#deep">前传与正片的因果对照</a>
+        <a href="#picks">合唱团选曲与和声编排</a>
+        <a href="#rank">社区评分分布解读</a>
+      </div>
+    </section>
+
+    <!-- 11 人气榜单 -->
+    <section class="block" id="rank">
+      <div class="block-head">
+        <h2>社区人气榜单</h2>
+        <span class="bh-note">8 条 · 综合评分与追更</span>
+      </div>
+      <ol class="rank">
+        <li><span class="rk-num">1</span><span class="rk-name">少年格鲁的第一份计划书</span><span class="rk-type">前传线</span><span class="rk-score">4.7</span></li>
+        <li><span class="rk-num">2</span><span class="rk-name">香蕉反应堆失控记录</span><span class="rk-type">实验室</span><span class="rk-score">4.6</span></li>
+        <li><span class="rk-num">3</span><span class="rk-name">三种口音下的小黄人语</span><span class="rk-type">配音花絮</span><span class="rk-score">4.5</span></li>
+        <li><span class="rk-num">4</span><span class="rk-name">小黄人时光机实验合集</span><span class="rk-type">番外合集</span><span class="rk-score">4.5</span></li>
+        <li><span class="rk-num">5</span><span class="rk-name">三姐妹的周末计划</span><span class="rk-type">家庭线</span><span class="rk-score">4.4</span></li>
+        <li><span class="rk-num">6</span><span class="rk-name">香蕉节大游行</span><span class="rk-type">独立短剧</span><span class="rk-score">4.3</span></li>
+        <li><span class="rk-num">7</span><span class="rk-name">格鲁的实验室装修日记</span><span class="rk-type">实验室</span><span class="rk-score">4.3</span></li>
+        <li><span class="rk-num">8</span><span class="rk-name">反派会议实录</span><span class="rk-type">反派线</span><span class="rk-score">4.2</span></li>
+      </ol>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="right-col" aria-label="辅助信息">
+    <div class="panel">
+      <div class="panel-title">热看条目</div>
+      <div class="hotlist">
+        <a href="#picks"><span class="hn">1</span>少年格鲁的第一份计划书<span class="hv">9.4</span></a>
+        <a href="#picks"><span class="hn">2</span>香蕉反应堆失控记录<span class="hv">9.1</span></a>
+        <a href="#picks"><span class="hn">3</span>三种口音下的小黄人语<span class="hv">8.8</span></a>
+        <a href="#picks"><span class="hn">4</span>三姐妹的周末计划<span class="hv">8.6</span></a>
+        <a href="#picks"><span class="hn">5</span>香蕉节大游行<span class="hv">8.5</span></a>
+        <a href="#picks"><span class="hn">6</span>时光机实验合集<span class="hv">8.4</span></a>
+        <a href="#picks"><span class="hn">7</span>反派会议实录<span class="hv">8.2</span></a>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">更新追踪</div>
+      <div class="feed">
+        <a href="#updates"><span class="dot"></span>实验室日志 第 6 集上线</a>
+        <a href="#updates"><span class="dot"></span>冬夜取暖计划定档 12/6</a>
+        <a href="#updates"><span class="dot"></span>时光机合辑补 3 分钟片段</a>
+        <a href="#updates"><span class="dot"></span>反派会议实录字幕校对完成</a>
+        <a href="#updates"><span class="dot"></span>食堂排队学社区翻拍版上线</a>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">系列时间线</div>
+      <div class="timeline">
+        <div class="tl-item"><b>前传线开启</b><span>少年格鲁形成反派目标</span></div>
+        <div class="tl-item"><b>正片主线</b><span>三位女儿加入家庭</span></div>
+        <div class="tl-item"><b>实验室档案期</b><span>机关与编号体系建立</span></div>
+        <div class="tl-item"><b>季节档扩张</b><span>按季节推出主题短剧</span></div>
+      </div>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-brand">
+      <strong>小黄人b站免费入口</strong>
+      <p>围绕小黄人系列短剧、番外与配音花絮整理的内容索引，按类型、时长与更新节奏归档，服务于想理清系列脉络的观众。</p>
+    </div>
+    <div>
+      <h4>内容频道</h4>
+      <ul>
+        <li><a href="#picks">精选短剧</a></li>
+        <li><a href="#updates">最新更新</a></li>
+        <li><a href="#category">分类筛选</a></li>
+        <li><a href="#rank">人气榜单</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>观看指引</h4>
+      <ul>
+        <li><a href="#overview">领域概览</a></li>
+        <li><a href="#deep">深度解析</a></li>
+        <li><a href="#guide">观看路径</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>社区</h4>
+      <ul>
+        <li><a href="#comments">共看评论</a></li>
+        <li><a href="#news">相关资讯</a></li>
+        <li><a href="#reco">延伸方向</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>本站条目名称、评分与更新信息为社区共看整理的示例记录，用于内容索引与观看参考；系列角色与作品版权归原权利人所有。</p>
+    <p>© 2026 小黄人b站免费入口 · 内容索引站</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var head=document.querySelector('.head');
+  var btn=document.getElementById('menuBtn');
+  if(btn&&head){
+    btn.addEventListener('click',function(){
+      var open=head.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.textContent=open?'✕':'☰';
+    });
+    document.querySelectorAll('#mainNav a').forEach(function(a){
+      a.addEventListener('click',function(){
+        head.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        btn.textContent='☰';
+      });
+    });
+  }
+
+  var filters=document.getElementById('filters');
+  var grid=document.getElementById('filterGrid');
+  var empty=document.getElementById('filterEmpty');
+  if(filters&&grid){
+    var items=Array.prototype.slice.call(grid.querySelectorAll('.fitem'));
+    filters.addEventListener('click',function(e){
+      var b=e.target.closest('button[data-cat]');
+      if(!b)return;
+      var cat=b.getAttribute('data-cat');
+      var isOn=b.classList.contains('on')&&cat!=='all';
+      filters.querySelectorAll('button').forEach(function(x){x.classList.remove('on');});
+      if(isOn){
+        filters.querySelector('button[data-cat="all"]').classList.add('on');
+        cat='all';
+      }else{
+        b.classList.add('on');
+      }
+      var shown=0;
+      items.forEach(function(it){
+        var match=cat==='all'||it.getAttribute('data-cat')===cat;
+        it.style.display=match?'':'none';
+        if(match)shown++;
+      });
+      empty.style.display=shown?'none':'block';
+    });
+    grid.addEventListener('click',function(e){
+      var a=e.target.closest('.fitem');
+      if(!a)return;
+      var cat=a.getAttribute('data-cat');
+      var target=filters.querySelector('button[data-cat="'+cat+'"]');
+      if(target){
+        target.click();
+      }
+    });
+  }
+})();
+</script>
+</body>
+          </html>
